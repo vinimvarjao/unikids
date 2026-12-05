@@ -6,109 +6,99 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unikids</title>
     <link rel="shortcut icon" href="../../../public/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500;600&display=swap"
+        rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="../../assets/tailwindtheme.js"></script>
+    <script src="../../../src/assets/tailwindtheme.js"></script>
 </head>
 
-<body class="bg-neutral-200">
-    <header class="bg-blue-100">
-        <div
-            class="container space-y-4 mx-auto px-4 py-4 flex flex-col items-center md:space-y-0 md:flex-row md:items-center md:justify-between">
-
-            <img src="../../../public/logo_1.png" alt="Logo da Unikids" class="w-36">
-            <nav class="flex gap-4 text-lg text-primary">
-                <a href="../../../index.html">Início</a>
-                <a href="../blog/index.html">Blog</a>
-                <a href="#">Contato</a>
+<body class="bg-white text-paragraph font-sans antialiased">
+    <header class="sticky top-0 z-20 bg-white/90 backdrop-blur border-b border-primary/10">
+        <div class="container mx-auto px-4 py-3 flex flex-col items-center gap-2 md:flex-row md:justify-between">
+            <a href="../../../index.html" aria-label="Unikids, página inicial">
+                <img src="../../../public/logo_1.png" alt="Logo da Unikids" class="w-32">
+            </a>
+            <nav class="flex gap-1 text-lg">
+                <a href="../../../index.html" class="px-4 py-2 rounded-full font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary text-primary-dark hover:bg-sky">Início</a>
+                <a href="../../../src/pages/blog/index.html" class="px-4 py-2 rounded-full font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary text-primary-dark hover:bg-sky">Blog</a>
+                <a href="#" aria-current="page" class="px-4 py-2 rounded-full font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary bg-primary text-white">Contato</a>
             </nav>
         </div>
     </header>
     <main>
-        <div class="container mx-auto my-4 font-bold">
 
-            <form class="bg-white rounded shadow-md p-4 mx-auto">
-                <h2 class="text-2xl text-primary mb-2">Envie-nos uma mensagem</h2>
-                <div class="mb-4">
-                    <label for="nome" class="text-paragraph-light">Nome</label>
-                    <input type="text" name="nome" id="nome"
-                        class="form-control w-full placeholder:text-gray-500 bg-stone-200 rounded"
-                        placeholder="Digite seu nome">
+        <section class="container mx-auto px-4 py-12 md:py-16 grid gap-12 lg:grid-cols-2">
+            <div class="space-y-8">
+                <div class="space-y-3">
+                    <h1 class="font-display text-4xl md:text-5xl text-primary-dark">Fale com a gente</h1>
+                    <p class="text-lg text-paragraph-light max-w-md">Tire dúvidas, agende uma visita ou mande um recado para a escola.</p>
                 </div>
-
-                <div class="mb-4">
-                    <label for="email" class="text-paragraph-light">Email</label>
-                    <input type="email" name="email" id="email"
-                        class="form-control w-full placeholder:text-gray-500 bg-stone-200 rounded"
-                        placeholder="Digite seu email">
+                <dl class="space-y-5">
+                    <div class="flex items-start gap-4">
+                        <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-secondary-light"><img src="../../../public/icon_phone.svg" alt="" class="h-6 w-6"></span>
+                        <div><dt class="font-medium text-paragraph">Telefone</dt><dd class="text-paragraph-light"><a href="tel:(XX) XXXXX-XXXX" class="hover:text-primary hover:underline">(79) XXXXX-XXXX</a></dd></div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-secondary-light"><img src="../../../public/icon_email.svg" alt="" class="h-6 w-6"></span>
+                        <div><dt class="font-medium text-paragraph">E-mail</dt><dd class="text-paragraph-light"><a href="mailto:contato@escolainfantil.com.br" class="hover:text-primary hover:underline">contato@unikids.com.br</a></dd></div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-secondary-light"><img src="../../../public/icon_map.svg" alt="" class="h-6 w-6"></span>
+                        <div><dt class="font-medium text-paragraph">Endereço</dt><dd class="text-paragraph-light">Rua X, 123 - Bairro Y - Cidade, Estado</dd></div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-secondary-light"><img src="../../../public/icon_schedule.svg" alt="" class="h-6 w-6"></span>
+                        <div><dt class="font-medium text-paragraph">Horário de atendimento</dt><dd class="text-paragraph-light">Segunda-feira a sexta-feira, das 8h às 18h</dd></div>
+                    </div>
+                </dl>
+            </div>
+            <form class="grid content-start gap-5 rounded-3xl border border-primary/10 bg-sky p-6 md:p-8">
+                <h2 class="font-display text-2xl text-primary-dark">Envie-nos uma mensagem</h2>
+                <div>
+                    <label for="nome" class="font-medium text-paragraph">Nome</label>
+                    <input type="text" name="nome" id="nome" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30" placeholder="Digite seu nome">
                 </div>
-
-                <div class="mb-4">
-                    <label for="mensagem" class="text-paragraph-light">Mensagem</label>
-                    <textarea name="mensagem" id="mensagem"
-                        class="form-control w-full bg-stone-200 placeholder:text-gray-500 bg-stone-200 rounded"
-                        placeholder="Digite sua mensagem"></textarea>
+                <div>
+                    <label for="email" class="font-medium text-paragraph">Email</label>
+                    <input type="email" name="email" id="email" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30" placeholder="Digite seu email">
                 </div>
-
-
+                <div>
+                    <label for="mensagem" class="font-medium text-paragraph">Mensagem</label>
+                    <textarea name="mensagem" id="mensagem" rows="5" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30" placeholder="Digite sua mensagem"></textarea>
+                </div>
                 <div class="text-right">
-                    <button type="submit"
-                        class="py-2 px-4 bg-primary-light text-white font-semibold rounded-lg shadow-md hover:bg-primary focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-opacity-75">Enviar</button>
-                </div>
-                <div class="flex flex-col">
-                    <div class="mb-4 flex gap-2">
-                        <img src="../../../public/icon_phone.svg" alt="">
-                        <p class="text-paragraph-light">Telefone: <a href="tel:(XX) XXXXX-XXXX">(79) XXXXX-XXXX</a></p>
-                    </div>
-                    <div class="mb-4 flex gap-2">
-                        <img src="../../../public/icon_email.svg" alt="">
-                        <p class="text-paragraph-light">E-mail: <a
-                                href="mailto:contato@escolainfantil.com.br">contato@unikids.com.br</a></p>
-                    </div>
-                </div>
-
-                <div class="mb-4 flex gap-2">
-                    <img src="../../../public/icon_map.svg" alt="">
-                    <p class="text-paragraph-light">Endereço: Rua X, 123 - Bairro Y - Cidade, Estado</p>
-                </div>
-
-                <div class="mb-4 flex gap-2">
-                    <img src="../../../public/icon_schedule.svg" alt="">
-                    <p class="text-paragraph-light">Horário de atendimento: Segunda-feira a sexta-feira, das 8h às 18h
-                    </p>
+                    <button type="submit" class="inline-flex items-center justify-center rounded-full bg-secondary px-6 py-3 font-bold text-paragraph shadow-sm transition hover:brightness-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">Enviar mensagem</button>
                 </div>
             </form>
-        </div>
-        <div class="bg-primary">
-            <div class="container mx-auto py-2 px-4">
-                <h2 class="text-2xl text-white py-2 font-bold">Nos visite</h2>
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3917.5000297552606!2d-37.075358588512586!3d-10.925550489187497!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71ab3f0b6497777%3A0x7b47144950f4af68!2sUNINASSAU%20-%20Aracaju!5e0!3m2!1spt-BR!2sbr!4v1700285679826!5m2!1spt-BR!2sbr"
-                    width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade" class="py-2"></iframe>
-            </div>
-        </div>
+        </section>
+        <section class="container mx-auto px-4 pb-16">
+            <h2 class="font-display text-3xl text-primary-dark mb-6">Nos visite</h2>
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3917.5000297552606!2d-37.075358588512586!3d-10.925550489187497!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x71ab3f0b6497777%3A0x7b47144950f4af68!2sUNINASSAU%20-%20Aracaju!5e0!3m2!1spt-BR!2sbr!4v1700285679826!5m2!1spt-BR!2sbr"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" title="Mapa da localização da escola"
+                referrerpolicy="no-referrer-when-downgrade" class="rounded-3xl"></iframe>
+        </section>
     </main>
-    <footer class="bg-secondary">
-        <div
-            class="container mx-auto flex justify-center px-4 py-4 gap-4 flex flex-col items-center text-sm text-zinc-800">
-            <img src="../../../public/logo_2.png" alt="Logo da UniKids" class="w-16">
-            <div class="text-center">
-                <p class="mx-6">Educando e construindo um futuro cada vez melhor.</p>
-                <p class="mx-6 "> Desenvolvido por
-                    <a href="https://github.com/kainniel">
-                        Danniel Soares
-                    </a>
-                    e
-                    <a href="https://github.com/pwdbymoral">
-                        Vinícius Varjão
-                    </a>
-                </p>
+    <footer class="bg-sky border-t-4 border-secondary">
+        <div class="container mx-auto px-4 py-10 flex flex-col items-center gap-6 text-center text-paragraph-light md:flex-row md:justify-between md:text-left">
+            <div class="flex flex-col items-center gap-4 md:flex-row">
+                <img src="../../../public/logo_2.png" alt="Logo da Unikids" class="w-16">
+                <div class="space-y-1">
+                    <p class="font-display text-xl text-primary-dark">Educando e construindo um futuro cada vez melhor.</p>
+                    <p class="text-sm">Desenvolvido por
+                        <a href="https://github.com/kainniel" class="underline underline-offset-2 hover:text-primary">Danniel Soares</a>
+                        e
+                        <a href="https://github.com/vinimvarjao" class="underline underline-offset-2 hover:text-primary">Vinícius Varjão</a>
+                    </p>
+                </div>
             </div>
-            <div class="flex flex-col gap-2">
-                <a href="../../../index.html" class="border-b-2 border-primary">Início</a>
-                <a href="../blog/index.html" class="border-b-2 border-primary">Blog</a>
-                <a href="#" class="border-b-2 border-primary">Contato</a>
-            </div>
+            <nav class="flex gap-6 font-medium text-primary-dark">
+                <a href="../../../index.html" class="hover:text-primary hover:underline underline-offset-4">Início</a>
+                <a href="../../../src/pages/blog/index.html" class="hover:text-primary hover:underline underline-offset-4">Blog</a>
+                <a href="#" class="hover:text-primary hover:underline underline-offset-4">Contato</a>
+            </nav>
         </div>
     </footer>
 </body>

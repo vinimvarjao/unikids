@@ -2,21 +2,26 @@ tailwind.config = {
     theme: {
         extend: {
             colors: {
-                primary:
-                {
-                    DEFAULT: '#0000ff',
-                    light: '#3b82f6',
-                    dark: '#2a59a1',
+                // azul e laranja vêm do logotipo
+                primary: {
+                    DEFAULT: '#2a59a1',
+                    light: '#3f72c0',
+                    dark: '#1b3d73',
                 },
-                secondary: '#ffd12b',
+                secondary: {
+                    DEFAULT: '#f7941d',
+                    light: '#ffd9a8',
+                },
+                sky: '#eef4fb',
                 paragraph: {
-                    DEFAULT: '#171717',
-                    light: '#404040',
-                }
+                    DEFAULT: '#1c2433',
+                    light: '#4a5568',
+                },
             },
             fontFamily: {
-                'montserrat': ['Montserrat', 'sans-serif'],
+                display: ['Fredoka', 'sans-serif'],
+                sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
             },
-        }
-    }
+        },
+    },
 }

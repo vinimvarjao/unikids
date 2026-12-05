@@ -6,173 +6,159 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unikids</title>
     <link rel="shortcut icon" href="./public/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500;600&display=swap"
+        rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="./src/assets/tailwindtheme.js"></script>
 </head>
 
-<body class="bg-neutral-200">
-    <header class="bg-blue-100">
-        <div
-            class="container space-y-4 mx-auto px-4 py-4 flex flex-col items-center md:space-y-0 md:flex-row md:items-center md:justify-between">
-
-            <img src="./public/logo_1.png" alt="Logo da Unikids" class="w-36">
-            <nav class="flex gap-4 text-lg text-primary">
-                <a href="#">Início</a>
-                <a href="./src/pages/blog/index.html">Blog</a>
-                <a href="./src/pages/contato/index.html">Contato</a>
+<body class="bg-white text-paragraph font-sans antialiased">
+    <header class="sticky top-0 z-20 bg-white/90 backdrop-blur border-b border-primary/10">
+        <div class="container mx-auto px-4 py-3 flex flex-col items-center gap-2 md:flex-row md:justify-between">
+            <a href="./index.html" aria-label="Unikids, página inicial">
+                <img src="./public/logo_1.png" alt="Logo da Unikids" class="w-32">
+            </a>
+            <nav class="flex gap-1 text-lg">
+                <a href="#" aria-current="page" class="px-4 py-2 rounded-full font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary bg-primary text-white">Início</a>
+                <a href="./src/pages/blog/index.html" class="px-4 py-2 rounded-full font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary text-primary-dark hover:bg-sky">Blog</a>
+                <a href="./src/pages/contato/index.html" class="px-4 py-2 rounded-full font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary text-primary-dark hover:bg-sky">Contato</a>
             </nav>
         </div>
     </header>
     <main>
-        <div class="bg-primary">
-            <div class="container p-8 mx-auto">
-                <h2 class="text-2xl text-zinc-100 font-montserrat pb-2">
-                    NOSSOS <strong class="text-bold">VALORES</strong>
-                </h2>
-                <div class="space-y-2">
-                    <div class="bg-white rounded shadow-md p-4 flex justify-start gap-4">
-                        <img src="./public/icon_star.svg" alt="Ícone de uma constelação" class="">
-                        <div class="text-paragraph">
-                            <strong class="text-bold text-primary-dark">Educação inclusiva: </strong>
-                            <p>
-                                Todas as crianças são bem-vindas, cultivamos um ambiente de respeito e acolhimento.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="bg-white rounded shadow-md p-4 flex justify-start gap-4">
-                        <img src="./public/icon_star.svg" alt="Ícone de uma constelação" class="">
-                        <div class="text-paragraph">
-                            <strong class="text-bold text-primary-dark">Aprendizado lúdico: </strong>
-                            <p>
-                                Aprendizagem divertida e prazerosa, com metodologias que estimulam a curiosidade e a
-                                criatividade.
-                            </p>
-                        </div>
-                    </div>
-                    <div class="bg-white rounded shadow-md p-4 flex justify-start gap-4">
-                        <img src="./public/icon_star.svg" alt="Ícone de uma constelação" class="">
-                        <div class="text-paragraph">
-                            <strong class="text-bold text-primary-dark">Desenvolvimento socioemocional: </strong>
-                            <p>
-                                Sabemos da importância do desenvolvimento emocional e promovemos atividades que ajudam
-                                as crianças a se conhecerem e se relacionarem.
-                            </p>
 
-                        </div>
+        <section class="bg-sky">
+            <div class="container mx-auto px-4 py-12 md:py-20 grid items-center gap-12 md:grid-cols-2">
+                <div class="space-y-6">
+                    <h1 class="font-display text-4xl md:text-6xl leading-tight text-primary-dark">
+                        Aprender é a melhor brincadeira
+                    </h1>
+                    <p class="text-lg md:text-xl text-paragraph-light max-w-md">
+                        Na Unikids, as crianças brincam, descobrem e crescem com a família por perto.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-4">
+                        <a href="#pre-matricula" class="inline-flex items-center justify-center rounded-full bg-secondary px-6 py-3 font-bold text-paragraph shadow-sm transition hover:brightness-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">Solicitar pré-matrícula</a>
+                        <a href="./src/pages/blog/index.html" class="font-medium text-primary underline underline-offset-4 hover:text-primary-dark">Ver o blog da escola</a>
                     </div>
-                    <div class="bg-white rounded shadow-md p-4 flex justify-start items-center gap-4">
-                        <img src="./public/icon_star.svg" alt="Ícone de uma constelação" class="">
-                        <div class="text-paragraph">
-                            <strong class="text-bold text-primary-dark">Foco na família: </strong>
-                            <p>
-                                A parceria com as famílias é essencial, por isso trabalhamos juntos para o
-                                desenvolvimento
-                                integral das crianças.
-                            </p>
-                        </div>
+                </div>
+                <div class="relative mx-auto w-full max-w-sm md:max-w-md">
+                    <div class="absolute inset-0 translate-x-4 translate-y-4 rounded-t-full rounded-b-3xl bg-secondary" aria-hidden="true"></div>
+                    <img src="./public/news_encontro.jpg" alt="Professora e aluna olhando juntas um globo terrestre"
+                        class="relative aspect-[4/5] w-full rounded-t-full rounded-b-3xl object-cover object-[42%_50%]">
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-primary-dark text-white">
+            <div class="container mx-auto px-4 py-14">
+                <h2 class="font-display text-3xl">No que acreditamos</h2>
+                <div class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:gap-0">
+                    <div class="lg:pr-6">
+                        <img src="./public/icon_star.svg" alt="" class="mb-3">
+                        <h3 class="font-display text-xl">Educação inclusiva</h3>
+                        <p class="mt-2 text-blue-100">Todas as crianças são bem-vindas, cultivamos um ambiente de respeito e acolhimento.</p>
+                    </div>
+                    <div class="lg:border-l lg:border-white/20 lg:px-6">
+                        <img src="./public/icon_star.svg" alt="" class="mb-3">
+                        <h3 class="font-display text-xl">Aprendizado lúdico</h3>
+                        <p class="mt-2 text-blue-100">Aprendizagem divertida e prazerosa, com metodologias que estimulam a curiosidade e a criatividade.</p>
+                    </div>
+                    <div class="lg:border-l lg:border-white/20 lg:px-6">
+                        <img src="./public/icon_star.svg" alt="" class="mb-3">
+                        <h3 class="font-display text-xl">Desenvolvimento socioemocional</h3>
+                        <p class="mt-2 text-blue-100">Promovemos atividades que ajudam as crianças a se conhecerem e se relacionarem.</p>
+                    </div>
+                    <div class="lg:border-l lg:border-white/20 lg:pl-6">
+                        <img src="./public/icon_star.svg" alt="" class="mb-3">
+                        <h3 class="font-display text-xl">Foco na família</h3>
+                        <p class="mt-2 text-blue-100">A parceria com as famílias é essencial: trabalhamos juntos pelo desenvolvimento integral das crianças.</p>
                     </div>
                 </div>
             </div>
-        </div>
-        <div class="container mx-auto p-4 font-bold">
-            <form class="bg-white rounded shadow-md p-4">
-                <h2 class="text-2xl text-primary mb-2">Solicite sua pré-matrícula</h2>
-                <div class="mb-4">
-                    <label for="nome-responsavel" class="text-paragraph-light">Nome completo do responsável</label>
-                    <input type="text" name="nome-responsavel" id="nome-responsavel"
-                        class="form-control w-full placeholder:text-gray-500 bg-stone-200 rounded"
-                        placeholder="Digite o nome completo">
-                </div>
+        </section>
 
-                <div class="mb-4">
-                    <label for="nome" class="text-paragraph-light">Nome completo do aluno</label>
-                    <input type="text" name="nome" id="nome"
-                        class="form-control w-full placeholder:text-gray-500 bg-stone-200 rounded"
-                        placeholder="Digite o nome completo">
+        <section id="pre-matricula" class="scroll-mt-20">
+            <div class="container mx-auto px-4 py-16 grid gap-10 lg:grid-cols-5">
+                <div class="lg:col-span-2 space-y-4">
+                    <h2 class="font-display text-3xl text-primary-dark">Solicite sua pré-matrícula</h2>
+                    <p class="text-lg text-paragraph-light max-w-sm">
+                        Preencha os dados ao lado e nossa equipe entra em contato para combinar uma visita.
+                    </p>
                 </div>
+                <form class="lg:col-span-3 grid gap-5 rounded-3xl border border-primary/10 bg-sky p-6 md:p-8 sm:grid-cols-2">
+                    <div class="sm:col-span-2">
+                        <label for="nome-responsavel" class="font-medium text-paragraph">Nome completo do responsável</label>
+                        <input type="text" name="nome-responsavel" id="nome-responsavel" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30" placeholder="Digite o nome completo">
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="nome" class="font-medium text-paragraph">Nome completo do aluno</label>
+                        <input type="text" name="nome" id="nome" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30" placeholder="Digite o nome completo">
+                    </div>
+                    <div>
+                        <label for="data-nascimento" class="font-medium text-paragraph">Data de nascimento</label>
+                        <input type="date" name="data-nascimento" id="data-nascimento" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30">
+                    </div>
+                    <div>
+                        <label for="sexo" class="font-medium text-paragraph">Sexo</label>
+                        <select name="sexo" id="sexo" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30">
+                            <option value="masculino">Masculino</option>
+                            <option value="feminino">Feminino</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="telefone" class="font-medium text-paragraph">Telefone</label>
+                        <input type="text" name="telefone" id="telefone" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30" placeholder="(XX) XXXXX-XXXX">
+                    </div>
+                    <div>
+                        <label for="email" class="font-medium text-paragraph">Email</label>
+                        <input type="email" name="email" id="email" class="mt-1 w-full rounded-xl border border-slate-300 bg-white px-4 py-3 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30" placeholder="Digite seu email">
+                    </div>
+                    <div class="sm:col-span-2 text-right">
+                        <button type="submit" class="inline-flex items-center justify-center rounded-full bg-secondary px-6 py-3 font-bold text-paragraph shadow-sm transition hover:brightness-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">Enviar pedido</button>
+                    </div>
+                </form>
+            </div>
+        </section>
 
-                <div class="mb-4">
-                    <label for="data-nascimento" class="text-paragraph-light">Data de nascimento</label>
-                    <input type="date" name="data-nascimento" id="data-nascimento"
-                        class="form-control w-full placeholder:text-gray-500 bg-stone-200 rounded"
-                        placeholder="DD/MM/AAAA">
+        <section class="bg-sky">
+            <div class="container mx-auto px-4 py-16">
+                <div class="flex flex-wrap items-end justify-between gap-2">
+                    <h2 class="font-display text-3xl text-primary-dark">Confira nossa galeria</h2>
+                    <a href="./src/pages/blog/index.html" class="font-medium text-primary underline underline-offset-4 hover:text-primary-dark">Ver todas as fotos</a>
                 </div>
-
-                <div class="mb-4">
-                    <label for="sexo" class="text-paragraph-light">Sexo</label>
-                    <select name="sexo" id="sexo"
-                        class="form-control w-full placeholder:text-gray-500 bg-stone-200 rounded"
-                        placeholder="Selecione seu sexo">
-                        <option value="masculino">Masculino</option>
-                        <option value="feminino">Feminino</option>
-                    </select>
-                </div>
-
-                <div class="mb-4">
-                    <label for="telefone" class="text-paragraph-light">Telefone</label>
-                    <input type="text" name="telefone" id="telefone"
-                        class="form-control w-full placeholder:text-gray-500 bg-stone-200 rounded"
-                        placeholder="(XX) XXXXX-XXXX">
-                </div>
-
-                <div class="mb-4">
-                    <label for="email" class="text-paragraph-light">Email</label>
-                    <input type="email" name="email" id="email"
-                        class="form-control w-full placeholder:text-gray-500 bg-stone-200 rounded"
-                        placeholder="Digite seu email">
-                </div>
-
-                <div class="text-right">
-                    <button type="submit"
-                        class="py-2 px-4 bg-primary-light text-white font-semibold rounded-lg shadow-md hover:bg-primary focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-opacity-75">Enviar</button>
-                </div>
-            </form>
-        </div>
-
-        <div class="container mx-auto p-4">
-            <div class="bg-white rounded shadow-md p-4">
-                <h2 class="text-2xl text-primary mb-2 font-bold">Confira nossa galeria</h2>
-                <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
-                    <img class="mx-auto shadow-xl border-4 border-secondary h-full" src="./public/news_emotions.jpeg"
-                        alt="" class="">
-                    <img class="mx-auto shadow-xl border-4 border-secondary h-full" src="./public/news_encontro.jpg"
-                        alt="" class="">
-                    <img class="mx-auto shadow-xl border-4 border-secondary h-full" src="./public/news_folclore.jpg"
-                        alt="" class="">
-                    <img class="mx-auto shadow-xl border-4 border-secondary h-full" src="./public/news_gincana.jpg"
-                        alt="" class="">
-                </div>
-                <div class="flex justify-end pt-2">
-                    <button class="py-2 px-4 bg-primary-light text-white font-semibold rounded-lg shadow-md hover:bg-primary focus:outline-none focus:ring-2 focus:ring-blue-400 focus:ring-opacity-75">
-
-                        <a href="./src/pages/blog/index.html">Veja mais ></a>
-                    </button>
+                <div class="mt-8 grid grid-cols-2 gap-4 auto-rows-[10rem] md:grid-cols-4 md:auto-rows-[14rem]">
+                    <img src="./public/news_folclore.jpg" alt="Apresentação de folclore na Unikids" loading="lazy"
+                        class="col-span-2 row-span-2 h-full w-full rounded-3xl object-cover">
+                    <img src="./public/news_gincana.jpg" alt="Crianças na gincana educativa" loading="lazy"
+                        class="h-full w-full rounded-3xl object-cover">
+                    <img src="./public/news_emotions.jpeg" alt="Atividade sobre emoções" loading="lazy"
+                        class="h-full w-full rounded-3xl object-cover">
+                    <img src="./public/news_moms.jpg" alt="Homenagem do Dia das Mães" loading="lazy"
+                        class="col-span-2 h-full w-full rounded-3xl object-cover">
                 </div>
             </div>
-
-        </div>
+        </section>
     </main>
-    <footer class="bg-secondary">
-        <div
-            class="container mx-auto flex justify-center px-4 py-4 gap-4 flex flex-col items-center text-sm text-zinc-800">
-            <img src="./public/logo_2.png" alt="Logo da UniKids" class="w-16">
-            <div class="text-center">
-                <p class="mx-6">Educando e construindo um futuro cada vez melhor.</p>
-                <p class="mx-6 "> Desenvolvido por
-                    <a href="https://github.com/kainniel">
-                        Danniel Soares
-                    </a>
-                    e
-                    <a href="https://github.com/pwdbymoral">
-                        Vinícius Varjão
-                    </a>
-                </p>
+    <footer class="bg-sky border-t-4 border-secondary">
+        <div class="container mx-auto px-4 py-10 flex flex-col items-center gap-6 text-center text-paragraph-light md:flex-row md:justify-between md:text-left">
+            <div class="flex flex-col items-center gap-4 md:flex-row">
+                <img src="./public/logo_2.png" alt="Logo da Unikids" class="w-16">
+                <div class="space-y-1">
+                    <p class="font-display text-xl text-primary-dark">Educando e construindo um futuro cada vez melhor.</p>
+                    <p class="text-sm">Desenvolvido por
+                        <a href="https://github.com/kainniel" class="underline underline-offset-2 hover:text-primary">Danniel Soares</a>
+                        e
+                        <a href="https://github.com/vinimvarjao" class="underline underline-offset-2 hover:text-primary">Vinícius Varjão</a>
+                    </p>
+                </div>
             </div>
-            <div class="flex flex-col gap-2">
-                <a href="#" class="w-20 border-b-2 border-primary">Início</a>
-                <a href="./src/pages/blog/index.html" class="border-b-2 border-primary">Blog</a>
-                <a href="./src/pages/contato/index.html" class="border-b-2 border-primary">Contato</a>
-            </div>
+            <nav class="flex gap-6 font-medium text-primary-dark">
+                <a href="#" class="hover:text-primary hover:underline underline-offset-4">Início</a>
+                <a href="./src/pages/blog/index.html" class="hover:text-primary hover:underline underline-offset-4">Blog</a>
+                <a href="./src/pages/contato/index.html" class="hover:text-primary hover:underline underline-offset-4">Contato</a>
+            </nav>
         </div>
     </footer>
 </body>

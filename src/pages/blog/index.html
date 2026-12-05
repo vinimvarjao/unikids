@@ -6,138 +6,126 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Unikids</title>
     <link rel="shortcut icon" href="../../../public/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500;600&display=swap"
+        rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
-    <script src="../../assets/tailwindtheme.js"></script>
-    <script src="../../assets/search.js"></script>
+    <script src="../../../src/assets/tailwindtheme.js"></script>
+    <script defer src="../../assets/search.js"></script>
 </head>
 
-<body class="bg-neutral-200">
-    <header class="bg-blue-100">
-        <div
-            class="container space-y-4 mx-auto px-4 py-4 flex flex-col items-center md:space-y-0 md:flex-row md:items-center md:justify-between">
-
-            <img src="../../../public/logo_1.png" alt="Logo da Unikids" class="w-36">
-            <nav class="flex gap-4 text-lg text-primary">
-                <a href="../../../index.html">Início</a>
-                <a href="#">Blog</a>
-                <a href="../contato/index.html">Contato</a>
+<body class="bg-white text-paragraph font-sans antialiased">
+    <header class="sticky top-0 z-20 bg-white/90 backdrop-blur border-b border-primary/10">
+        <div class="container mx-auto px-4 py-3 flex flex-col items-center gap-2 md:flex-row md:justify-between">
+            <a href="../../../index.html" aria-label="Unikids, página inicial">
+                <img src="../../../public/logo_1.png" alt="Logo da Unikids" class="w-32">
+            </a>
+            <nav class="flex gap-1 text-lg">
+                <a href="../../../index.html" class="px-4 py-2 rounded-full font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary text-primary-dark hover:bg-sky">Início</a>
+                <a href="#" aria-current="page" class="px-4 py-2 rounded-full font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary bg-primary text-white">Blog</a>
+                <a href="../../../src/pages/contato/index.html" class="px-4 py-2 rounded-full font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-primary text-primary-dark hover:bg-sky">Contato</a>
             </nav>
         </div>
     </header>
-    <main class="pb-2 min-h-[80vh]">
-        <div class="flex flex-col items-center py-12 bg-primary">
-            <h2 class="text-3xl text-white font-montserrat">BLOG <strong class="font-bold">UNIKIDS</strong></h2>
-            <span class="text-white text-center">Confira nossos artigos, fotos e vídeos</span>
-            <div class="flex w-1/2 items-center mt-2">
-                <input type="search" id="input-busca" placeholder="Busque por tags" class="w-full rounded py-2 px-4"
-                    onchange="search(this)">
+    <main>
+
+        <section class="bg-sky">
+            <div class="container mx-auto px-4 py-12 md:py-16 space-y-4">
+                <h1 class="font-display text-4xl md:text-5xl text-primary-dark">Blog da Unikids</h1>
+                <p class="text-lg text-paragraph-light">Confira nossos artigos, fotos e vídeos.</p>
+                <label for="input-busca" class="sr-only">Buscar por tags</label>
+                <input type="search" id="input-busca" placeholder="Busque por tags" onchange="search(this)"
+                    class="w-full max-w-md rounded-full border border-slate-300 bg-white px-5 py-3 placeholder:text-slate-400 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/30">
             </div>
-        </div>
-        <div class="container mx-auto p-4 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            <div class="bg-white rounded shadow-md lg:hover:scale-105 lg:hover:duration-200">
-                <img src="../../../public/news_encontro.jpg" alt="" class="object-cover w-full h-64 rounded-t">
-                <div class="p4 text-center pt-2 pb-4 px-4">
-                    <span class="tags text-primary-light pb-2">
-                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="w-4 h-4 inline mr-1">
+        </section>
+        <div class="container mx-auto min-h-[60vh] px-4 py-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white transition-shadow hover:shadow-lg">
+                <img src="../../../public/news_encontro.jpg" alt="" loading="lazy" class="h-56 w-full object-cover">
+                <div class="p-5">
+                    <span class="tags inline-flex items-center gap-1 rounded-full bg-sky px-3 py-1 text-sm text-primary-dark">
+                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="h-4 w-4">
                         encontro, família
                     </span>
-                    <h2 class="text-paragraph text-xl">Encontro entre professores e alunos
-                    </h2>
-                    <p class="text-paragraph-light">
-                        O Encontro entre professores e alunos da Unikids foi um momento muito importante. Nossos
-                        docentes e estudantes puderam conversar e compartilhar experiências.
-                    </p>
+                    <h2 class="mt-3 font-display text-xl text-primary-dark">Encontro entre professores e alunos</h2>
+                    <p class="mt-2 text-paragraph-light">O Encontro entre professores e alunos da Unikids foi um momento muito importante. Nossos docentes e estudantes puderam conversar e compartilhar experiências.</p>
                 </div>
-            </div>
-            <div class="bg-white rounded shadow-md lg:hover:scale-105 lg:hover:duration-200">
-                <img src="../../../public/news_moms.jpg" alt="" class="object-cover w-full h-64 rounded-t">
-                <div class="p4 text-center pt-2 pb-4 px-4">
-                    <span class="tags text-primary-light pb-2">
-                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="w-4 h-4 inline mr-1">
-                        família, festa</span>
-                    <h2 class="text-paragraph text-xl">Dia das mães</h2>
-                    <p class="text-paragraph-light">
-                        As crianças da Unikids prepararam uma linda homenagem para as mamães. Elas cantaram músicas,
-                        fizeram apresentações e entregaram presentes feitos por elas mesmas.
-                    </p>
+            </article>
+            <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white transition-shadow hover:shadow-lg">
+                <img src="../../../public/news_moms.jpg" alt="" loading="lazy" class="h-56 w-full object-cover">
+                <div class="p-5">
+                    <span class="tags inline-flex items-center gap-1 rounded-full bg-sky px-3 py-1 text-sm text-primary-dark">
+                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="h-4 w-4">
+                        família, festa
+                    </span>
+                    <h2 class="mt-3 font-display text-xl text-primary-dark">Dia das mães</h2>
+                    <p class="mt-2 text-paragraph-light">As crianças da Unikids prepararam uma linda homenagem para as mamães. Elas cantaram músicas, fizeram apresentações e entregaram presentes feitos por elas mesmas.</p>
                 </div>
-            </div>
-            <div class="bg-white rounded shadow-md lg:hover:scale-105 lg:hover:duration-200">
-                <img src="../../../public/news_folclore.jpg" alt="" class="object-cover w-full h-64 rounded-t">
-                <div class="p4 text-center pt-2 pb-4 px-4">
-                    <span class="tags text-primary-light pb-2">
-                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="w-4 h-4 inline mr-1">
-                        festa</span>
-                    <h2 class="text-paragraph text-xl">Dia do folclore</h2>
-                    <p class="text-paragraph-light">
-                        A Unikids comemorou o Dia do Folclore com uma festa muito divertida. As crianças aprenderam
-                        sobre lendas, mitos e histórias do folclore brasileiro. Elas também brincaram, dançaram e se
-                        divertiram muito.
-                    </p>
+            </article>
+            <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white transition-shadow hover:shadow-lg">
+                <img src="../../../public/news_folclore.jpg" alt="" loading="lazy" class="h-56 w-full object-cover">
+                <div class="p-5">
+                    <span class="tags inline-flex items-center gap-1 rounded-full bg-sky px-3 py-1 text-sm text-primary-dark">
+                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="h-4 w-4">
+                        festa
+                    </span>
+                    <h2 class="mt-3 font-display text-xl text-primary-dark">Dia do folclore</h2>
+                    <p class="mt-2 text-paragraph-light">A Unikids comemorou o Dia do Folclore com uma festa muito divertida. As crianças aprenderam sobre lendas, mitos e histórias do folclore brasileiro. Elas também brincaram, dançaram e se divertiram muito.</p>
                 </div>
-            </div>
-            <div class="bg-white rounded shadow-md lg:hover:scale-105 lg:hover:duration-200">
-                <img src="../../../public/news_science.jpg" alt="" class="object-cover w-full h-64 rounded-t">
-                <div class="p4 text-center pt-2 pb-4 px-4">
-                    <span class="tags text-primary-light pb-2">
-                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="w-4 h-4 inline mr-1">
-                        ciências</span>
-                    <h2 class="text-paragraph text-xl">Feira de ciências</h2>
-                    <p class="text-paragraph-light">
-                        A Feira de Ciências da Unikids foi um evento muito interessante. As crianças apresentaram seus
-                        projetos científicos para os pais e professores. Os projetos foram muito criativos e inovadores.
-                    </p>
+            </article>
+            <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white transition-shadow hover:shadow-lg">
+                <img src="../../../public/news_science.jpg" alt="" loading="lazy" class="h-56 w-full object-cover">
+                <div class="p-5">
+                    <span class="tags inline-flex items-center gap-1 rounded-full bg-sky px-3 py-1 text-sm text-primary-dark">
+                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="h-4 w-4">
+                        ciências
+                    </span>
+                    <h2 class="mt-3 font-display text-xl text-primary-dark">Feira de ciências</h2>
+                    <p class="mt-2 text-paragraph-light">A Feira de Ciências da Unikids foi um evento muito interessante. As crianças apresentaram seus projetos científicos para os pais e professores. Os projetos foram muito criativos e inovadores.</p>
                 </div>
-            </div>
-            <div class="bg-white rounded shadow-md lg:hover:scale-105 lg:hover:duration-200">
-                <img src="../../../public/news_emotions.jpeg" alt="" class="object-cover w-full h-64 rounded-t">
-                <div class="p4 text-center pt-2 pb-4 px-4">
-                    <span class="tags text-primary-light pb-2">
-                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="w-4 h-4 inline mr-1">
-                        artigo, educação</span>
-                    <h2 class="text-paragraph text-xl">A importância das emoções na educação</h2>
-                    <p class="text-paragraph-light">
-                        A Unikids acredita que as emoções são importantes para o desenvolvimento das crianças. Por isso,
-                        a escola promove atividades que ajudam as crianças a compreender e lidar com suas emoções.
-                    </p>
+            </article>
+            <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white transition-shadow hover:shadow-lg">
+                <img src="../../../public/news_emotions.jpeg" alt="" loading="lazy" class="h-56 w-full object-cover">
+                <div class="p-5">
+                    <span class="tags inline-flex items-center gap-1 rounded-full bg-sky px-3 py-1 text-sm text-primary-dark">
+                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="h-4 w-4">
+                        artigo, educação
+                    </span>
+                    <h2 class="mt-3 font-display text-xl text-primary-dark">A importância das emoções na educação</h2>
+                    <p class="mt-2 text-paragraph-light">A Unikids acredita que as emoções são importantes para o desenvolvimento das crianças. Por isso, a escola promove atividades que ajudam as crianças a compreender e lidar com suas emoções.</p>
                 </div>
-            </div>
-            <div class="bg-white rounded shadow-md lg:hover:scale-105 lg:hover:duration-200">
-                <img src="../../../public/news_gincana.jpg" alt="" class="object-cover w-full h-64 rounded-t">
-                <div class="p4 text-center pt-2 pb-4 px-4">
-                    <span class="tags text-primary-light pb-2">
-                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="w-4 h-4 inline mr-1">
-                        esportes, gincana</span>
-                    <h2 class="text-paragraph text-xl">XV Gincana educativa</h2>
-                    <p class="text-paragraph-light">
-                        A XV Gincana Educativa da Unikids foi um sucesso! As crianças se divertiram muito participando
-                        das atividades. Elas também aprenderam coisas novas e desenvolveram habilidades importantes.
-                    </p>
+            </article>
+            <article class="overflow-hidden rounded-3xl border border-primary/10 bg-white transition-shadow hover:shadow-lg">
+                <img src="../../../public/news_gincana.jpg" alt="" loading="lazy" class="h-56 w-full object-cover">
+                <div class="p-5">
+                    <span class="tags inline-flex items-center gap-1 rounded-full bg-sky px-3 py-1 text-sm text-primary-dark">
+                        <img src="../../../public/icon_tag.svg" alt="Ícone de tag" class="h-4 w-4">
+                        esportes, gincana
+                    </span>
+                    <h2 class="mt-3 font-display text-xl text-primary-dark">XV Gincana educativa</h2>
+                    <p class="mt-2 text-paragraph-light">A XV Gincana Educativa da Unikids foi um sucesso! As crianças se divertiram muito participando das atividades. Elas também aprenderam coisas novas e desenvolveram habilidades importantes.</p>
                 </div>
-            </div>
+            </article>
         </div>
     </main>
-    <footer class="bg-secondary">
-        <div
-            class="container mx-auto flex justify-center px-4 py-4 gap-4 flex flex-col items-center text-sm text-zinc-800">
-            <img src="../../../public/logo_2.png" alt="Logo da UniKids" class="w-16">
-            <div class="text-center">
-                <p class="mx-6">Educando e construindo um futuro cada vez melhor.</p>
-                <p class="mx-6 "> Desenvolvido por
-                    <a href="https://github.com/kainniel">
-                        Danniel Soares
-                    </a>
-                    e
-                    <a href="https://github.com/pwdbymoral">
-                        Vinícius Varjão
-                    </a>
-                </p>
+    <footer class="bg-sky border-t-4 border-secondary">
+        <div class="container mx-auto px-4 py-10 flex flex-col items-center gap-6 text-center text-paragraph-light md:flex-row md:justify-between md:text-left">
+            <div class="flex flex-col items-center gap-4 md:flex-row">
+                <img src="../../../public/logo_2.png" alt="Logo da Unikids" class="w-16">
+                <div class="space-y-1">
+                    <p class="font-display text-xl text-primary-dark">Educando e construindo um futuro cada vez melhor.</p>
+                    <p class="text-sm">Desenvolvido por
+                        <a href="https://github.com/kainniel" class="underline underline-offset-2 hover:text-primary">Danniel Soares</a>
+                        e
+                        <a href="https://github.com/vinimvarjao" class="underline underline-offset-2 hover:text-primary">Vinícius Varjão</a>
+                    </p>
+                </div>
             </div>
-            <div class="flex flex-col gap-2">
-                <a href="../../../index.html" class="w-20 border-b-2 border-primary">Início</a>
-                <a href="#" class="border-b-2 border-primary">Blog</a>
-                <a href="../contato/index.html" class="border-b-2 border-primary">Contato</a>
-            </div>
+            <nav class="flex gap-6 font-medium text-primary-dark">
+                <a href="../../../index.html" class="hover:text-primary hover:underline underline-offset-4">Início</a>
+                <a href="#" class="hover:text-primary hover:underline underline-offset-4">Blog</a>
+                <a href="../../../src/pages/contato/index.html" class="hover:text-primary hover:underline underline-offset-4">Contato</a>
+            </nav>
         </div>
     </footer>
 </body>
