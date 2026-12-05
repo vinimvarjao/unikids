@@ -4,7 +4,7 @@
 
 **Desenvolvedores:**
 
-* [Vinícius Varjão](https://github.com/pwdbymoral)
+* [Vinícius Varjão](https://github.com/vinimvarjao)
 * [Danniel Soares](https://github.com/kainniel)
 
 **Tecnologias:**
